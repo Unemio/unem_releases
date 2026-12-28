@@ -1,15 +1,20 @@
 {
-  "latest_version": "1.0.2.7",
-  "min_supported_version": "1.0.0.0",
+  "latest_version": "1.2.0.0",
+  "min_supported_version": "1.0.2.7",
   "force_update": true,
   "update_type": "security",
   "platform": "windows",
   "update_notes": {
     "vi": [
-      "Điều chỉnh kiểu chữ in"
+      "• Thu ngân: gộp/tách bàn, trả món, chờ xác nhận, QR gọi món, màn hình khách",
+      "• Thanh toán: phụ thu, VAT, QR ngân hàng, hoá đơn điện tử",
+      "• Mới: ca làm việc, chấm công",
+      "• Mới: Quản lý cửa hàng (sản phẩm, kho, báo cáo, nhân viên...)",
+      "• Chọn máy in riêng cho bill, phiếu kho, báo cáo",
+      "• Giao diện mới giống bản web, dễ nhìn hơn"
     ]
   },
-  "zip_file_name": "Unem-Windows-1.0.2.7.zip",
-  "zip_download_url": "https://github.com/Unemio/unem_releases/releases/download/win-v1.0.2.7/Unem-Windows-v1.0.2.7.zip",
-  "release_date": "2026-05-25"
+  "zip_file_name": "Unem-Windows-v1.2.0.0.zip",
+  "zip_download_url": "https://github.com/Unemio/unem_releases/releases/download/win-v1.2.0.0/Unem-Windows-v1.2.0.0.zip",
+  "release_date": "2026-12-28"
 }
